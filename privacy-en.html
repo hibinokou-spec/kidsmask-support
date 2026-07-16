@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KidsMask Privacy Policy</title>
+<style>
+  :root{ --apricot-deep:#D9824C; --mint-deep:#3EA98A; --cream:#F6EFE2; --brown:#8C6E5C; --ink:#3a322c; }
+  body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--cream);line-height:1.8}
+  a{color:var(--apricot-deep)}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 60px}
+  h1{color:var(--apricot-deep)} h2{color:var(--mint-deep);margin-top:1.6em}
+  .updated{color:var(--brown);font-size:.9rem}
+  .back{display:inline-block;margin-bottom:16px}
+  .lang{float:right;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← KidsMask Support</a>
+  <span class="lang"><a href="privacy.html">日本語</a></span>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: July 16, 2026</p>
+
+  <p>kouworks ("we") deeply respects the privacy of users of the iOS app "KidsMask" (the "App"). This policy explains how the App handles information.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>The App does <strong>not collect any personal information, usage data, or face data</strong>. We operate no servers, and none of your videos, photos, or face information is ever transmitted off your device. No user account is required.</p>
+
+  <h2>2. Face Data Handling</h2>
+  <p>The core function of the App is face detection and mosaic (blur) processing. We want to be completely clear about how face-related data is handled:</p>
+  <ul>
+    <li>KidsMask performs face detection entirely on your device using Apple's Vision framework and bundled machine learning models (YuNet CoreML, MIT licensed; dlib, public domain). The App does not collect, store, or transmit face data or biometric information.</li>
+    <li>During processing, only face bounding box coordinates (x, y, width, height) are used. These coordinates are used only during the active processing of your selected video or photo, are held in memory only, and are discarded immediately after processing completes (zero retention).</li>
+    <li>The App does not create or retain any persistent face templates, embeddings, biometric identifiers, or facial recognition database. Any intermediate data used internally to tell one face from another within the same photo or video is computed transiently in memory solely to apply the mosaic; it is never written to storage, never leaves the device, and is discarded as soon as processing completes. The App has no face pre-registration or enrollment feature.</li>
+    <li>No face data is ever sent to or shared with any external server or third party. There is no external storage location where such data could be kept.</li>
+    <li>The App makes no network requests during face detection or media processing.</li>
+    <li>KidsMask contains no analytics SDKs, no crash reporting services, no advertising networks, and no telemetry systems.</li>
+  </ul>
+
+  <h2>3. Video and Photo Processing (On-Device)</h2>
+  <p>All processing, including face detection and mosaic application, runs <strong>entirely on your device</strong>. The videos and photos you process never leave your device.</p>
+
+  <h2>4. Photo Library Access</h2>
+  <p>The App accesses your photo library to import the videos and photos you select and to save the processed results. Access is limited to your explicit actions, and permission can be changed at any time from the iOS Settings app.</p>
+
+  <h2>5. In-App Purchases</h2>
+  <p>Upgrading to Pro is processed through Apple's StoreKit. Purchase and restore information is managed by Apple; we do not obtain or store any payment information.</p>
+
+  <h2>6. Third Parties and Network Communication</h2>
+  <p>Because we collect no information, there is nothing to share with third parties. The App uses no analytics or advertising SDKs and does not transmit user data externally, including during face detection and media processing.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>The App is designed for families. As described above, we collect no information, so we do not obtain any information about children either.</p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>This policy may be revised as needed. If there are significant changes, we will announce them on this page.</p>
+
+  <h2>9. Contact</h2>
+  <p>For inquiries about this policy, please contact <a href="mailto:contact@kou-works.jp">contact@kou-works.jp</a>.</p>
+
+  <p style="margin-top:2em;color:var(--brown)">© kouworks / Kou Hibino</p>
+</div>
+</body>
+</html>
